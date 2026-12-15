@@ -71,3 +71,4 @@ Yes. Deactivate from Help > License > Deactivate on the old machine, then activa
 Doodly is a trademark of its respective owner. Doodly Enterprise is distributed by its publisher, and this page reflects release notes for the Windows desktop edition only. Asset packs and third-party audio remain subject to their own license terms.
 
 <!-- m:687aed060d -->
+
